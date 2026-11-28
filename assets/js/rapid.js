@@ -28,6 +28,12 @@
 	var showPrice = root.getAttribute('data-show-price') === '1';
 	var showStock = root.getAttribute('data-show-stock') === '1';
 
+	// Quantities typed for rows a search has removed travel as hidden inputs,
+	// so every typed quantity still reaches the cart on submit.
+	var kept = el('div', 'rapid__kept');
+	kept.hidden = true;
+	(root.querySelector('.rapid__form') || root).appendChild(kept);
+
 	var debounceTimer = null;
 	var currentController = null;
 
@@ -37,10 +43,11 @@
 		}
 	}
 
-	// Capture quantities already entered so a re-render does not lose them.
+	// Capture quantities already entered (visible rows and kept ones) so a
+	// re-render does not lose them. A quantity cleared to 0 drops out here.
 	function capturedQuantities() {
 		var map = {};
-		var inputs = body.querySelectorAll('.rapid__qty');
+		var inputs = root.querySelectorAll('.rapid__kept input, .rapid__body .rapid__qty');
 
 		Array.prototype.forEach.call(inputs, function (input) {
 			var name = input.getAttribute('name') || '';
@@ -148,9 +155,12 @@
 
 	function render(products) {
 		var quantities = capturedQuantities();
+		var shown = {};
 		body.textContent = '';
+		kept.textContent = '';
+		products = products || [];
 
-		if (!products || !products.length) {
+		if (!products.length) {
 			var tr = el('tr', 'rapid__empty-row');
 			tr.setAttribute('role', 'row');
 			var td = el('td', null, i18n.noResults || 'No products found.');
@@ -158,14 +168,27 @@
 			td.setAttribute('colspan', '99');
 			tr.appendChild(td);
 			body.appendChild(tr);
-			return;
 		}
 
 		var fragment = document.createDocumentFragment();
 		products.forEach(function (product) {
+			shown[String(product.id)] = true;
 			fragment.appendChild(buildRow(product, quantities));
 		});
 		body.appendChild(fragment);
+
+		// A row back in the results takes its value from the hidden twin above.
+		Object.keys(quantities).forEach(function (id) {
+			if (!shown[id]) {
+				var hidden = document.createElement('input');
+				hidden.type = 'hidden';
+				hidden.name = 'rapid_qty[' + id + ']';
+				hidden.value = quantities[id];
+				kept.appendChild(hidden);
+			}
+		});
+
+		syncTally();
 	}
 
 	function fetchProducts() {
@@ -240,6 +263,8 @@
 				queued += 1;
 			}
 		});
+
+		queued += kept.children.length;
 
 		if (tallyCount) {
 			tallyCount.textContent = String(queued);

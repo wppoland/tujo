@@ -305,7 +305,7 @@ final class Settings implements HasHooks
                                         <?php
                                         printf(
                                             /* translators: 1: minimum, 2: maximum */
-                                            esc_html__('How many matches to show before customers load more. Lower keeps the form compact and quick; higher shows more at once. Between %1$d and %2$d.', 'tujo'),
+                                            esc_html__('How many products the form shows at once, also per search. There is no paging: customers reach the rest by searching. Between %1$d and %2$d.', 'tujo'),
                                             (int) self::MIN_PER_PAGE,
                                             (int) self::MAX_PER_PAGE,
                                         );

@@ -5,7 +5,7 @@ Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 1.1.9
+Stable tag: 1.1.10
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -38,7 +38,7 @@ place to read the source, file a bug or send a patch.
 * Configurable product scope: **all products** or **selected categories only**.
 * Batched add-to-cart: set quantities on many products and add them all in one submit, with a notice summarising how many went into the cart.
 * Choose which columns to show: image, SKU, price, stock.
-* Configurable search results per page.
+* Configurable number of products the table shows, also per search (no paging).
 * Works without JavaScript: the first page of products renders as a plain table and the submit still batches into the cart.
 * Accessible, mobile-friendly markup (the table collapses to cards on small screens), visible focus states and screen-reader labels.
 * Translation ready (POT included) and clean uninstall.
@@ -64,7 +64,7 @@ Included in Tujo:
 
 Tujo Pro adds:
 
-* CSV / paste import
+* Bulk SKU paste
 * Saved order lists
 * Customer-specific pricing
 * Per-role forms
@@ -106,7 +106,7 @@ products this affects.
 
 Yes. Without JavaScript the form shows the first page of in-scope products and the
 submit button still adds the selected quantities to the cart server-side. The
-live search and category filter are progressive enhancements.
+live search is a progressive enhancement.
 
 = How does adding to the cart work? =
 
@@ -138,6 +138,12 @@ Tujo does not connect to any external services. The live product search runs aga
 Tujo is fully translatable and ships the `tujo.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
 == Changelog ==
+
+= 1.1.10 =
+* Fixed: a quantity typed before a new search was lost when that product left the results. Every typed quantity now reaches the cart.
+* Fixed: the table showed fewer products than "Results per page" when variable or unpriced products were among them.
+* Fixed: on block themes the live search did nothing, because its settings never reached the page.
+* The "Results per page" help text says how the form behaves: there is no paging, customers reach other products by searching.
 
 = 1.1.9 =
 * Plugins list shows a shortcut to the settings screen.
