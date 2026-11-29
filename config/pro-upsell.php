@@ -30,11 +30,11 @@ return [
         ],
         [
             'en' => ['title' => 'Customer-specific pricing', 'desc' => 'A fixed price per customer account or a percentage off per role, shown in the quick-order table and charged in the cart.'],
-            'pl' => ['title' => 'Ceny per klient', 'desc' => 'Stała cena dla konta klienta albo rabat procentowy dla roli, widoczne w tabeli zamówienia i naliczane w koszyku.'],
+            'pl' => ['title' => 'Ceny dla klienta', 'desc' => 'Stała cena dla konta klienta albo rabat procentowy dla roli, widoczne w tabeli zamówienia i naliczane w koszyku.'],
         ],
         [
             'en' => ['title' => 'Per-role forms', 'desc' => 'Different product scopes, columns, intros and default SKU lines per role.'],
-            'pl' => ['title' => 'Formularze per rola', 'desc' => 'Różne zakresy produktów, kolumny, intro i domyślne linie SKU per rola.'],
+            'pl' => ['title' => 'Formularze dla ról', 'desc' => 'Dla każdej roli inny zakres produktów, kolumny, tekst wstępny i domyślne linie SKU.'],
         ],
     ],
 ];
