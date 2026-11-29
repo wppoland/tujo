@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Tujo - Quick Order for WooCommerce 1.1.4\n"
+"Project-Id-Version: Tujo - Quick Order for WooCommerce 1.1.10\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tujo\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-05T11:15:19+00:00\n"
+"POT-Creation-Date: 2026-11-28T21:37:49+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: tujo\n"
@@ -85,202 +85,203 @@ msgstr ""
 msgid "What %s adds"
 msgstr ""
 
-#: src/Admin/Settings.php:73
-msgid "Tujo: Quick Order Form"
-msgstr ""
-
-#: src/Admin/Settings.php:74
+#: src/Admin/Settings.php:54
+#: src/Admin/Settings.php:86
 msgid "Tujo"
 msgstr ""
 
-#: src/Admin/Settings.php:123
+#: src/Admin/Settings.php:85
+msgid "Tujo: Quick Order Form"
+msgstr ""
+
+#: src/Admin/Settings.php:135
 msgid "A fast bulk order form for your shop"
 msgstr ""
 
 #. translators: %s: shortcode wrapped in <code>.
-#: src/Admin/Settings.php:128
+#: src/Admin/Settings.php:140
 #, php-format
 msgid "Drop %s into any page to let customers search products by name or SKU, set quantities and add many to the cart in one click, perfect for B2B, wholesale and reorders."
 msgstr ""
 
-#: src/Admin/Settings.php:139
+#: src/Admin/Settings.php:151
 msgid "General"
 msgstr ""
 
-#: src/Admin/Settings.php:144
+#: src/Admin/Settings.php:156
 msgid "Enable quick order"
 msgstr ""
 
-#: src/Admin/Settings.php:155
+#: src/Admin/Settings.php:167
 msgid "Show the quick order form on the storefront."
 msgstr ""
 
-#: src/Admin/Settings.php:158
+#: src/Admin/Settings.php:170
 msgid "When off, the shortcode renders nothing, handy while you set things up. Turn it on once you are ready for customers to use it."
 msgstr ""
 
-#: src/Admin/Settings.php:167
+#: src/Admin/Settings.php:179
 msgid "Product scope"
 msgstr ""
 
-#: src/Admin/Settings.php:172
+#: src/Admin/Settings.php:184
 msgid "Which products?"
 msgstr ""
 
-#: src/Admin/Settings.php:181
+#: src/Admin/Settings.php:193
 msgid "All products"
 msgstr ""
 
-#: src/Admin/Settings.php:184
+#: src/Admin/Settings.php:196
 msgid "Selected categories only"
 msgstr ""
 
-#: src/Admin/Settings.php:188
+#: src/Admin/Settings.php:200
 msgid "Limits what customers can search and add. Leave on \"All products\" for a general reorder form, or pick categories to scope it to one range (for example wholesale lines only)."
 msgstr ""
 
-#: src/Admin/Settings.php:191
+#: src/Admin/Settings.php:203
 msgid "Either scope lists only products that are ordered as they are. Products with options, for example size or colour, are left out: a quantity box cannot say which variation the customer wants, so they pick that on the product page."
 msgstr ""
 
 #. translators: %d: number of published products with options (variable products)
-#: src/Admin/Settings.php:199
+#: src/Admin/Settings.php:211
 #, php-format
 msgid "%d published product in your shop has options and will not appear in the quick order form."
 msgid_plural "%d published products in your shop have options and will not appear in the quick order form."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Admin/Settings.php:218
+#: src/Admin/Settings.php:230
 msgid "Categories"
 msgstr ""
 
-#: src/Admin/Settings.php:222
+#: src/Admin/Settings.php:234
 msgid "No product categories found yet."
 msgstr ""
 
-#: src/Admin/Settings.php:225
+#: src/Admin/Settings.php:237
 msgid "Product categories"
 msgstr ""
 
-#: src/Admin/Settings.php:239
+#: src/Admin/Settings.php:251
 msgid "Only products in the ticked categories appear in the form. Tick none and the form falls back to showing all products."
 msgstr ""
 
-#: src/Admin/Settings.php:249
+#: src/Admin/Settings.php:261
 msgid "Columns"
 msgstr ""
 
-#: src/Admin/Settings.php:250
+#: src/Admin/Settings.php:262
 msgid "Choose which columns appear in the order table. Product name and quantity are always shown, for example:"
 msgstr ""
 
-#: src/Admin/Settings.php:253
+#: src/Admin/Settings.php:265
 #: templates/order-form.php:72
 #: templates/order-form.php:107
 msgid "Product"
 msgstr ""
 
-#: src/Admin/Settings.php:254
+#: src/Admin/Settings.php:266
 msgid "Qty"
 msgstr ""
 
-#: src/Admin/Settings.php:257
+#: src/Admin/Settings.php:269
 msgid "Espresso beans, 1 kg"
 msgstr ""
 
-#: src/Admin/Settings.php:264
+#: src/Admin/Settings.php:276
 #: templates/order-form.php:70
 #: templates/order-form.php:96
 msgid "Image"
 msgstr ""
 
-#: src/Admin/Settings.php:264
+#: src/Admin/Settings.php:276
 msgid "Show a product thumbnail."
 msgstr ""
 
-#: src/Admin/Settings.php:265
+#: src/Admin/Settings.php:277
 #: templates/order-form.php:74
 #: templates/order-form.php:115
 msgid "SKU"
 msgstr ""
 
-#: src/Admin/Settings.php:265
+#: src/Admin/Settings.php:277
 msgid "Show the product SKU."
 msgstr ""
 
-#: src/Admin/Settings.php:266
+#: src/Admin/Settings.php:278
 #: templates/order-form.php:77
 #: templates/order-form.php:118
 msgid "Price"
 msgstr ""
 
-#: src/Admin/Settings.php:266
+#: src/Admin/Settings.php:278
 msgid "Show the product price."
 msgstr ""
 
-#: src/Admin/Settings.php:267
+#: src/Admin/Settings.php:279
 #: templates/order-form.php:80
 #: templates/order-form.php:121
 msgid "Stock"
 msgstr ""
 
-#: src/Admin/Settings.php:267
+#: src/Admin/Settings.php:279
 msgid "Show stock availability."
 msgstr ""
 
-#: src/Admin/Settings.php:274
+#: src/Admin/Settings.php:286
 msgid "Search"
 msgstr ""
 
-#: src/Admin/Settings.php:279
+#: src/Admin/Settings.php:291
 msgid "Results per page"
 msgstr ""
 
 #. translators: 1: minimum, 2: maximum
-#: src/Admin/Settings.php:296
+#: src/Admin/Settings.php:308
 #, php-format
-msgid "How many matches to show before customers load more. Lower keeps the form compact and quick; higher shows more at once. Between %1$d and %2$d."
+msgid "How many products the form shows at once, also per search. There is no paging: customers reach the rest by searching. Between %1$d and %2$d."
 msgstr ""
 
-#: src/Service/OrderForm.php:86
+#: src/Service/OrderForm.php:98
 msgid "Searching…"
 msgstr ""
 
-#: src/Service/OrderForm.php:87
+#: src/Service/OrderForm.php:99
 msgid "No products found."
 msgstr ""
 
-#: src/Service/OrderForm.php:88
+#: src/Service/OrderForm.php:100
 msgid "Something went wrong. Please try again."
 msgstr ""
 
-#: src/Service/OrderForm.php:171
+#: src/Service/OrderForm.php:183
 msgid "Quick order is disabled."
 msgstr ""
 
-#: src/Service/OrderForm.php:177
+#: src/Service/OrderForm.php:189
 msgid "Your session expired. Please reload the page."
 msgstr ""
 
-#: src/Service/OrderForm.php:372
+#: src/Service/OrderForm.php:402
 msgid "Out of stock"
 msgstr ""
 
 #. translators: %d: number of items in stock
-#: src/Service/OrderForm.php:381
+#: src/Service/OrderForm.php:411
 #, php-format
 msgid "%d in stock"
 msgid_plural "%d in stock"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Service/OrderForm.php:387
+#: src/Service/OrderForm.php:417
 msgid "In stock"
 msgstr ""
 
 #. translators: %d: number of products added to the cart
-#: src/Service/OrderForm.php:444
+#: src/Service/OrderForm.php:474
 #, php-format
 msgid "%d product added to your cart."
 msgid_plural "%d products added to your cart."
@@ -288,14 +289,14 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of products that could not be added
-#: src/Service/OrderForm.php:455
+#: src/Service/OrderForm.php:485
 #, php-format
 msgid "%d product could not be added."
 msgid_plural "%d products could not be added."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Service/OrderForm.php:463
+#: src/Service/OrderForm.php:493
 msgid "No quantities were entered."
 msgstr ""
 

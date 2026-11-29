@@ -16,25 +16,25 @@ return [
     'price_from' => 29,
     'currency'   => 'EUR',
     'lead'       => [
-        'en' => 'The 0.4.0 release completes the Track 3 roadmap with per-role order forms.',
-        'pl' => 'Wydanie 0.4.0 uzupełnia roadmapę Track 3 o formularze per rola.',
+        'en' => 'Four additions for repeat B2B buyers: pasted SKU lists, saved lists, customer prices and per-role forms.',
+        'pl' => 'Cztery dodatki dla stałych klientów B2B: wklejanie SKU, zapisane listy, ceny klienta i formularze per rola.',
     ],
     'features'   => [
         [
-            'en' => ['title' => 'CSV / paste import', 'desc' => 'Paste SKU and quantity lines via [rapid_bulk_paste] and add everything to the cart in one submit.'],
-            'pl' => ['title' => 'Zapisane listy zamówień', 'desc' => 'Zapisz wklejone linie SKU jako nazwaną listę i wczytaj ją przy kolejnym zamówieniu hurtowym.'],
+            'en' => ['title' => 'Bulk SKU paste', 'desc' => 'Paste SKU and quantity lines via [rapid_bulk_paste] and add everything to the cart in one submit.'],
+            'pl' => ['title' => 'Wklejanie SKU', 'desc' => 'Wklej listę SKU i ilości przez shortcode [rapid_bulk_paste] i dodaj wszystko do koszyka w jednym kroku.'],
         ],
         [
             'en' => ['title' => 'Saved order lists', 'desc' => 'Logged-in customers save named SKU lists, reload them into the paste box, and delete lists they no longer need.'],
-            'pl' => ['title' => 'Import CSV / wklej', 'desc' => 'Wklej listę SKU i ilości przez shortcode [rapid_bulk_paste] i dodaj wszystko do koszyka w jednym kroku.'],
+            'pl' => ['title' => 'Zapisane listy zamówień', 'desc' => 'Zapisz wklejone linie SKU jako nazwaną listę i wczytaj ją przy kolejnym zamówieniu hurtowym.'],
         ],
         [
-            'en' => ['title' => 'Customer-specific pricing', 'desc' => 'Show role- or customer-based prices in the quick-order table via rapid/product_price_html (shipped).'],
-            'pl' => ['title' => 'Ceny per klient', 'desc' => 'Pokaż ceny zależne od roli lub klienta w tabeli zamówienia przez rapid/product_price_html (wdrożone).'],
+            'en' => ['title' => 'Customer-specific pricing', 'desc' => 'A fixed price per customer account or a percentage off per role, shown in the quick-order table and charged in the cart.'],
+            'pl' => ['title' => 'Ceny per klient', 'desc' => 'Stała cena dla konta klienta albo rabat procentowy dla roli, widoczne w tabeli zamówienia i naliczane w koszyku.'],
         ],
         [
-            'en' => ['title' => 'Per-role forms', 'desc' => 'Different product scopes, columns, intros and default SKU lines per role (shipped).'],
-            'pl' => ['title' => 'Formularze per rola', 'desc' => 'Różne zakresy produktów, kolumny, intro i domyślne linie SKU per rola (wdrożone).'],
+            'en' => ['title' => 'Per-role forms', 'desc' => 'Different product scopes, columns, intros and default SKU lines per role.'],
+            'pl' => ['title' => 'Formularze per rola', 'desc' => 'Różne zakresy produktów, kolumny, intro i domyślne linie SKU per rola.'],
         ],
     ],
 ];

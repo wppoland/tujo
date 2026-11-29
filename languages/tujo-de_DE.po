@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Rapid - Quick Order Form for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tujo\n"
-"POT-Creation-Date: 2026-10-05T11:15:19+00:00\n"
+"POT-Creation-Date: 2026-11-28T21:37:49+00:00\n"
 "PO-Revision-Date: 2026-06-16T20:24:04+00:00\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: German <de@li.org>\n"
@@ -91,43 +91,43 @@ msgstr "eine Lizenz, alle PRO-Funktionen"
 msgid "What %s adds"
 msgstr "Was %s ergänzt"
 
-#: src/Admin/Settings.php:73
-msgid "Tujo: Quick Order Form"
-msgstr "Tujo: Schnellbestellformular"
-
-#: src/Admin/Settings.php:74
+#: src/Admin/Settings.php:54 src/Admin/Settings.php:86
 msgid "Tujo"
 msgstr "Tujo"
 
-#: src/Admin/Settings.php:123
+#: src/Admin/Settings.php:85
+msgid "Tujo: Quick Order Form"
+msgstr "Tujo: Schnellbestellformular"
+
+#: src/Admin/Settings.php:135
 msgid "A fast bulk order form for your shop"
 msgstr "Ein schnelles Sammelbestellformular für deinen Shop"
 
 #. translators: %s: shortcode wrapped in <code>.
-#: src/Admin/Settings.php:128
+#: src/Admin/Settings.php:140
 #, php-format
 msgid ""
 "Drop %s into any page to let customers search products by name or SKU, set "
 "quantities and add many to the cart in one click, perfect for B2B, wholesale "
 "and reorders."
 msgstr ""
-"Füge %s auf einer beliebigen Seite ein, damit Kunden Produkte nach Namen oder"
-" SKU suchen, Mengen festlegen und viele mit einem Klick in den Warenkorb "
+"Füge %s auf einer beliebigen Seite ein, damit Kunden Produkte nach Namen "
+"oder SKU suchen, Mengen festlegen und viele mit einem Klick in den Warenkorb "
 "legen können, ideal für B2B, Großhandel und Nachbestellungen."
 
-#: src/Admin/Settings.php:139
+#: src/Admin/Settings.php:151
 msgid "General"
 msgstr "Allgemein"
 
-#: src/Admin/Settings.php:144
+#: src/Admin/Settings.php:156
 msgid "Enable quick order"
 msgstr "Schnellbestellung aktivieren"
 
-#: src/Admin/Settings.php:155
+#: src/Admin/Settings.php:167
 msgid "Show the quick order form on the storefront."
 msgstr "Zeige das Schnellbestellformular im Schaufenster an."
 
-#: src/Admin/Settings.php:158
+#: src/Admin/Settings.php:170
 msgid ""
 "When off, the shortcode renders nothing, handy while you set things up. Turn "
 "it on once you are ready for customers to use it."
@@ -136,23 +136,23 @@ msgstr ""
 "beim Einrichten. Schalte es ein, sobald du für die Nutzung durch Kunden "
 "bereit sind."
 
-#: src/Admin/Settings.php:167
+#: src/Admin/Settings.php:179
 msgid "Product scope"
 msgstr "Produktumfang"
 
-#: src/Admin/Settings.php:172
+#: src/Admin/Settings.php:184
 msgid "Which products?"
 msgstr "Welche Produkte?"
 
-#: src/Admin/Settings.php:181
+#: src/Admin/Settings.php:193
 msgid "All products"
 msgstr "Alle Produkte"
 
-#: src/Admin/Settings.php:184
+#: src/Admin/Settings.php:196
 msgid "Selected categories only"
 msgstr "Nur ausgewählte Kategorien"
 
-#: src/Admin/Settings.php:188
+#: src/Admin/Settings.php:200
 msgid ""
 "Limits what customers can search and add. Leave on \"All products\" for a "
 "general reorder form, or pick categories to scope it to one range (for "
@@ -163,20 +163,19 @@ msgstr ""
 "Kategorien aus, um es auf einen Bereich zu beschränken (z. B. nur "
 "Großhandelslinien)."
 
-#: src/Admin/Settings.php:191
+#: src/Admin/Settings.php:203
 msgid ""
 "Either scope lists only products that are ordered as they are. Products with "
 "options, for example size or colour, are left out: a quantity box cannot say "
 "which variation the customer wants, so they pick that on the product page."
 msgstr ""
 "Beide Umfänge listen nur Produkte auf, die so bestellt werden, wie sie sind. "
-"Produkte mit Optionen, zum Beispiel Größe oder Farbe, werden ausgelassen: Ein"
-" Mengenfeld kann nicht angeben, welche Variante der Kunde möchte, daher wählt"
-" er sie auf der Produktseite."
+"Produkte mit Optionen, zum Beispiel Größe oder Farbe, werden ausgelassen: "
+"Ein Mengenfeld kann nicht angeben, welche Variante der Kunde möchte, daher "
+"wählt er sie auf der Produktseite."
 
-#. translators: %d: number of published products with options (variable
-#. products)
-#: src/Admin/Settings.php:199
+#. translators: %d: number of published products with options (variable products)
+#: src/Admin/Settings.php:211
 #, php-format
 msgid ""
 "%d published product in your shop has options and will not appear in the "
@@ -191,19 +190,19 @@ msgstr[1] ""
 "%d veröffentlichte Produkte in deinem Shop haben Optionen und erscheinen "
 "nicht im Schnellbestellformular."
 
-#: src/Admin/Settings.php:218
+#: src/Admin/Settings.php:230
 msgid "Categories"
 msgstr "Kategorien"
 
-#: src/Admin/Settings.php:222
+#: src/Admin/Settings.php:234
 msgid "No product categories found yet."
 msgstr "Es wurden noch keine Produktkategorien gefunden."
 
-#: src/Admin/Settings.php:225
+#: src/Admin/Settings.php:237
 msgid "Product categories"
 msgstr "Produktkategorien"
 
-#: src/Admin/Settings.php:239
+#: src/Admin/Settings.php:251
 msgid ""
 "Only products in the ticked categories appear in the form. Tick none and the "
 "form falls back to showing all products."
@@ -211,124 +210,121 @@ msgstr ""
 "Im Formular erscheinen nur Produkte in den angekreuzten Kategorien. Markiere "
 "„Keine“ und das Formular zeigt wieder alle Produkte an."
 
-#: src/Admin/Settings.php:249
+#: src/Admin/Settings.php:261
 msgid "Columns"
 msgstr "Spalten"
 
-#: src/Admin/Settings.php:250
+#: src/Admin/Settings.php:262
 msgid ""
-"Choose which columns appear in the order table. Product name and quantity are"
-" always shown, for example:"
+"Choose which columns appear in the order table. Product name and quantity "
+"are always shown, for example:"
 msgstr ""
-"Wähle aus, welche Spalten in der Bestelltabelle angezeigt werden. Produktname"
-" und Menge werden immer angezeigt, zum Beispiel:"
+"Wähle aus, welche Spalten in der Bestelltabelle angezeigt werden. "
+"Produktname und Menge werden immer angezeigt, zum Beispiel:"
 
-#: src/Admin/Settings.php:253 templates/order-form.php:72
+#: src/Admin/Settings.php:265 templates/order-form.php:72
 #: templates/order-form.php:107
 msgid "Product"
 msgstr "Produkt"
 
-#: src/Admin/Settings.php:254
+#: src/Admin/Settings.php:266
 msgid "Qty"
 msgstr "Menge"
 
-#: src/Admin/Settings.php:257
+#: src/Admin/Settings.php:269
 msgid "Espresso beans, 1 kg"
 msgstr "Espressobohnen, 1 kg"
 
-#: src/Admin/Settings.php:264 templates/order-form.php:70
+#: src/Admin/Settings.php:276 templates/order-form.php:70
 #: templates/order-form.php:96
 msgid "Image"
 msgstr "Bild"
 
-#: src/Admin/Settings.php:264
+#: src/Admin/Settings.php:276
 msgid "Show a product thumbnail."
 msgstr "Miniaturansicht eines Produkts anzeigen."
 
-#: src/Admin/Settings.php:265 templates/order-form.php:74
+#: src/Admin/Settings.php:277 templates/order-form.php:74
 #: templates/order-form.php:115
 msgid "SKU"
 msgstr "Artikelnummer"
 
-#: src/Admin/Settings.php:265
+#: src/Admin/Settings.php:277
 msgid "Show the product SKU."
 msgstr "Zeige die Produkt-SKU an."
 
-#: src/Admin/Settings.php:266 templates/order-form.php:77
+#: src/Admin/Settings.php:278 templates/order-form.php:77
 #: templates/order-form.php:118
 msgid "Price"
 msgstr "Preis"
 
-#: src/Admin/Settings.php:266
+#: src/Admin/Settings.php:278
 msgid "Show the product price."
 msgstr "Zeige den Produktpreis an."
 
-#: src/Admin/Settings.php:267 templates/order-form.php:80
+#: src/Admin/Settings.php:279 templates/order-form.php:80
 #: templates/order-form.php:121
 msgid "Stock"
 msgstr "Aktie"
 
-#: src/Admin/Settings.php:267
+#: src/Admin/Settings.php:279
 msgid "Show stock availability."
 msgstr "Lagerverfügbarkeit anzeigen."
 
-#: src/Admin/Settings.php:274
+#: src/Admin/Settings.php:286
 msgid "Search"
 msgstr "Suchen"
 
-#: src/Admin/Settings.php:279
+#: src/Admin/Settings.php:291
 msgid "Results per page"
 msgstr "Ergebnisse pro Seite"
 
 #. translators: 1: minimum, 2: maximum
-#: src/Admin/Settings.php:296
+#: src/Admin/Settings.php:308
 #, php-format
 msgid ""
-"How many matches to show before customers load more. Lower keeps the form "
-"compact and quick; higher shows more at once. Between %1$d and %2$d."
+"How many products the form shows at once, also per search. There is no "
+"paging: customers reach the rest by searching. Between %1$d and %2$d."
 msgstr ""
-"Wie viele Übereinstimmungen werden angezeigt, bevor Kunden mehr laden? Unten "
-"bleibt die Form kompakt und schnell; Höher zeigt mehr auf einmal. Zwischen "
-"%1$d und %2$d."
 
-#: src/Service/OrderForm.php:86
+#: src/Service/OrderForm.php:98
 msgid "Searching…"
 msgstr "Suche..."
 
-#: src/Service/OrderForm.php:87
+#: src/Service/OrderForm.php:99
 msgid "No products found."
 msgstr "Keine Produkte gefunden."
 
-#: src/Service/OrderForm.php:88
+#: src/Service/OrderForm.php:100
 msgid "Something went wrong. Please try again."
 msgstr "Etwas ist schief gelaufen. Bitte versuche es erneut."
 
-#: src/Service/OrderForm.php:171
+#: src/Service/OrderForm.php:183
 msgid "Quick order is disabled."
 msgstr "Die Schnellbestellung ist deaktiviert."
 
-#: src/Service/OrderForm.php:177
+#: src/Service/OrderForm.php:189
 msgid "Your session expired. Please reload the page."
 msgstr "deine Sitzung ist abgelaufen. Bitte lade die Seite neu."
 
-#: src/Service/OrderForm.php:372
+#: src/Service/OrderForm.php:402
 msgid "Out of stock"
 msgstr "Ausverkauft"
 
 #. translators: %d: number of items in stock
-#: src/Service/OrderForm.php:381
+#: src/Service/OrderForm.php:411
 #, php-format
 msgid "%d in stock"
 msgid_plural "%d in stock"
 msgstr[0] "%d auf Lager"
 msgstr[1] "%d auf Lager"
 
-#: src/Service/OrderForm.php:387
+#: src/Service/OrderForm.php:417
 msgid "In stock"
 msgstr "Auf Lager"
 
 #. translators: %d: number of products added to the cart
-#: src/Service/OrderForm.php:444
+#: src/Service/OrderForm.php:474
 #, php-format
 msgid "%d product added to your cart."
 msgid_plural "%d products added to your cart."
@@ -336,14 +332,14 @@ msgstr[0] "%d Produkt wurde deinem Warenkorb hinzugefügt."
 msgstr[1] "%d Produkte wurden deinem Warenkorb hinzugefügt."
 
 #. translators: %d: number of products that could not be added
-#: src/Service/OrderForm.php:455
+#: src/Service/OrderForm.php:485
 #, php-format
 msgid "%d product could not be added."
 msgid_plural "%d products could not be added."
 msgstr[0] "%d Produkt konnte nicht hinzugefügt werden."
 msgstr[1] "%d Produkte konnten nicht hinzugefügt werden."
 
-#: src/Service/OrderForm.php:463
+#: src/Service/OrderForm.php:493
 msgid "No quantities were entered."
 msgstr "Es wurden keine Mengen eingegeben."
 
@@ -381,6 +377,15 @@ msgstr "Positionen in der Warteschlange"
 msgid "Tujo requires WooCommerce to be active."
 msgstr ""
 "Für Tujo, Schnellbestellformular für WooCommerce muss WooCommerce aktiv sein."
+
+#, php-format
+#~ msgid ""
+#~ "How many matches to show before customers load more. Lower keeps the form "
+#~ "compact and quick; higher shows more at once. Between %1$d and %2$d."
+#~ msgstr ""
+#~ "Wie viele Übereinstimmungen werden angezeigt, bevor Kunden mehr laden? "
+#~ "Unten bleibt die Form kompakt und schnell; Höher zeigt mehr auf einmal. "
+#~ "Zwischen %1$d und %2$d."
 
 #~ msgid "Wkrótce"
 #~ msgstr "Demnächst"

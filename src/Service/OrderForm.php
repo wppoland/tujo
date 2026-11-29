@@ -33,6 +33,12 @@ final class OrderForm implements HasHooks
     /** Hard cap on distinct line items accepted in one submit. */
     private const MAX_LINES = 200;
 
+    /** Pages read to fill one table when rows are dropped as not purchasable. */
+    private const MAX_QUERY_PAGES = 5;
+
+    /** Search matches read before scope and type filters narrow them. */
+    private const MAX_SEARCH_IDS = 200;
+
     public function registerHooks(): void
     {
         add_shortcode('rapid_order', [$this, 'render']);
@@ -75,6 +81,12 @@ final class OrderForm implements HasHooks
         }
 
         $settings = $this->settings();
+
+        // Block themes render the shortcode before wp_enqueue_scripts, and
+        // wp_localize_script() drops data for a handle not registered yet.
+        if (! wp_script_is('rapid', 'registered')) {
+            $this->registerAssets();
+        }
 
         wp_enqueue_style('rapid');
         wp_enqueue_script('rapid');
@@ -229,6 +241,8 @@ final class OrderForm implements HasHooks
             // product is not, so it stays out of the table and the search.
             'has_password' => false,
             'limit'        => $perPage,
+            // Excluded in the query, not after it, so they never use up the limit.
+            'type'         => array_values(array_diff(array_keys(wc_get_product_types()), ['variable', 'grouped', 'external'])),
             'orderby'      => 'title',
             'order'        => 'ASC',
             'return'       => 'objects',
@@ -245,7 +259,7 @@ final class OrderForm implements HasHooks
             // excerpt and SKU; resolve the matching ids through it, then let
             // wc_get_products() apply the rest of this method's own constraints
             // (status, category, limit) to that id set via 'include'.
-            $matchingIds = \WC_Data_Store::load('product')->search_products($term, '', false, false, $perPage);
+            $matchingIds = \WC_Data_Store::load('product')->search_products($term, '', false, false, self::MAX_SEARCH_IDS);
 
             if ([] === $matchingIds) {
                 return [];
@@ -260,15 +274,28 @@ final class OrderForm implements HasHooks
             $args['category'] = $categorySlugs;
         }
 
-        /** @var array<int, \WC_Product> $products */
-        $products = wc_get_products($args);
+        // Keep only purchasable products so the form never offers something that
+        // cannot be ordered, and read further pages so dropped rows (no price)
+        // do not leave the table short of the configured number.
+        $found = [];
 
-        // Keep only purchasable, visible products so the form never offers
-        // something that cannot be ordered.
-        return array_values(array_filter(
-            $products,
-            static fn (\WC_Product $product): bool => $product->is_purchasable() && 'variable' !== $product->get_type(),
-        ));
+        for ($page = 1; $page <= self::MAX_QUERY_PAGES && count($found) < $perPage; $page++) {
+            $args['page'] = $page;
+            /** @var array<int, \WC_Product> $batch */
+            $batch = wc_get_products($args);
+
+            foreach ($batch as $product) {
+                if ($product->is_purchasable()) {
+                    $found[] = $product;
+                }
+            }
+
+            if (count($batch) < $perPage) {
+                break;
+            }
+        }
+
+        return array_slice($found, 0, $perPage);
     }
 
     /**
