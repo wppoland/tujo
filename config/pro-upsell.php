@@ -15,10 +15,6 @@ return [
     'sellable'   => true,
     'price_from' => 29,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'Four additions for repeat B2B buyers: pasted SKU lists, saved lists, customer prices and per-role forms.',
-        'pl' => 'Cztery dodatki dla stałych klientów B2B: wklejanie SKU, zapisane listy, ceny klienta i formularze per rola.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Bulk SKU paste', 'desc' => 'Paste SKU and quantity lines via [rapid_bulk_paste] and add everything to the cart in one submit.'],
