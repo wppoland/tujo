@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Rapid - Quick Order Form for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tujo\n"
-"POT-Creation-Date: 2026-11-28T21:37:49+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:49:23+00:00\n"
 "PO-Revision-Date: 2026-06-16T20:24:04+00:00\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: German <de@li.org>\n"
@@ -408,3 +408,9 @@ msgstr ""
 #, php-format
 #~ msgid "od %d zł/rok"
 #~ msgstr "ab %d zł/Jahr"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:474
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
