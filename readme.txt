@@ -137,6 +137,10 @@ Tujo does not connect to any external services. The live product search runs aga
 
 Tujo is fully translatable and ships the `tujo.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Tujo stores its settings in your WordPress database and adds the products a shopper picks to the normal WooCommerce cart; it stores no personal data of its own, sets no cookies and sends nothing off-site. Full details: [plogins.com/tujo/privacy/](https://plogins.com/tujo/privacy/)
+
 == Changelog ==
 
 = 1.1.12 =
